@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ortho Weekly</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; background: #fff; color: #1b1b1b; }
+  img { width: 160px; border-radius: 12px; }
+  code { background: #f1f1f1; padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+</style>
+</head>
+<body>
+  <img src="cover.png" alt="Ortho Weekly">
+  <h1>Ortho Weekly</h1>
+  <p>Privater Podcast-Feed. In Apple Podcasts: <i>Mediathek → … → Sendung per URL folgen</i>, in Overcast: <i>+ → Add URL</i>.</p>
+  <p><code id="feed">feed.xml</code></p>
+  <script>document.getElementById('feed').textContent = new URL('feed.xml', location.href).href;</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# PubMed-Suchbegriffe pro Kategorie. Reihenfolge = Priorität (ein Paper landet in der ersten passenden Kategorie).
+hip_preservation:
+  label: "Hip preservation"
+  query: >-
+    ("periacetabular osteotomy"[tiab] OR "Bernese osteotomy"[tiab] OR "Ganz osteotomy"[tiab]
+    OR "surgical hip dislocation"[tiab] OR "femoroacetabular impingement"[tiab]
+    OR "hip arthroscopy"[tiab] OR "hip preservation"[tiab] OR "hip dysplasia"[tiab]
+    OR "dysplasia of the hip"[tiab] OR "developmental dysplasia"[tiab] OR "borderline dysplasia"[tiab]
+    OR "acetabular dysplasia"[tiab] OR "acetabular retroversion"[tiab] OR "slipped capital femoral epiphysis"[tiab]
+    OR Perthes[tiab] OR "femoral version"[tiab] OR "femoral anteversion"[tiab] OR "femoral torsion"[tiab]
+    OR "derotation osteotomy"[tiab] OR "derotational osteotomy"[tiab] OR "intertrochanteric osteotomy"[tiab]
+    OR "cam morphology"[tiab] OR "pincer"[tiab] OR "ligamentum teres"[tiab]
+    OR ((labrum[tiab] OR labral[tiab]) AND hip[tiab]))
+hip_general:
+  label: "Hip surgery"
+  query: >-
+    (hip[tiab] OR acetabul*[tiab] OR "femoral head"[tiab] OR "femoral neck"[tiab]
+    OR "total hip"[tiab] OR "hip arthroplasty"[tiab] OR "hip replacement"[tiab])
+trauma:
+  label: "Trauma"
+  query: >-
+    (fracture*[tiab] OR trauma[tiab] OR polytrauma[tiab] OR "multiple trauma"[tiab] OR nonunion[tiab]
+    OR "non-union"[tiab] OR osteosynthesis[tiab] OR "internal fixation"[tiab]
+    OR "intramedullary nail*"[tiab] OR "fracture-related infection"[tiab])
+  # In NEJM/Lancet/JAMA etc. nur echte Frakturarbeiten (sonst zu viel Nicht-Orthopädie)
+  general_query: >-
+    (fracture*[tiab] OR "hip fracture"[tiab] OR polytrauma[tiab])

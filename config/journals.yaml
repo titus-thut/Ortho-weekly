@@ -1,0 +1,33 @@
+# PubMed-Journal-Abkürzungen ([ta]). tier: 1 = Top-Journal, 2 = sehr gut, 3 = solide.
+# "general" = grosse allgemeinmedizinische Journals: nur Treffer mit Ortho-Thema werden berücksichtigt.
+orthopaedic:
+  - {ta: "J Bone Joint Surg Am", tier: 1}
+  - {ta: "Bone Joint J", tier: 1}
+  - {ta: "Clin Orthop Relat Res", tier: 1}
+  - {ta: "Am J Sports Med", tier: 1}
+  - {ta: "J Arthroplasty", tier: 1}
+  - {ta: "J Orthop Trauma", tier: 1}
+  - {ta: "Arthroscopy", tier: 2}
+  - {ta: "J Hip Preserv Surg", tier: 2}
+  - {ta: "Hip Int", tier: 2}
+  - {ta: "Injury", tier: 2}
+  - {ta: "Acta Orthop", tier: 2}
+  - {ta: "Bone Joint Res", tier: 2}
+  - {ta: "J Am Acad Orthop Surg", tier: 2}
+  - {ta: "Knee Surg Sports Traumatol Arthrosc", tier: 2}
+  - {ta: "J Pediatr Orthop", tier: 2}
+  - {ta: "Bone Jt Open", tier: 3}
+  - {ta: "JB JS Open Access", tier: 3}
+  - {ta: "Arch Orthop Trauma Surg", tier: 3}
+  - {ta: "Eur J Trauma Emerg Surg", tier: 3}
+  - {ta: "Int Orthop", tier: 3}
+  - {ta: "Orthop Traumatol Surg Res", tier: 3}
+  - {ta: "Orthop J Sports Med", tier: 3}
+  - {ta: "J Trauma Acute Care Surg", tier: 3}
+general:
+  - {ta: "N Engl J Med", tier: 0}
+  - {ta: "Lancet", tier: 0}
+  - {ta: "JAMA", tier: 0}
+  - {ta: "BMJ", tier: 0}
+  - {ta: "JAMA Surg", tier: 0}
+  - {ta: "JAMA Netw Open", tier: 1}

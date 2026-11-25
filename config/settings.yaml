@@ -1,0 +1,39 @@
+# Ortho Weekly – zentrale Einstellungen
+podcast:
+  title: "Ortho Weekly – Hip Preservation, Hip & Trauma"
+  author: "Ortho Weekly"
+  description: "Weekly briefing on the most important new papers in hip preservation surgery, hip surgery and orthopaedic trauma."
+  language: "en"
+  target_words: 2100          # ca. 15 Minuten
+  host_name: "your host"
+
+selection:
+  lookback_days: 7
+  total_papers: 7             # 6–8 empfohlen
+  # Anteil pro Kategorie (Richtwert für die KI-Auswahl)
+  weights:
+    hip_preservation: 0.40
+    hip_general: 0.25
+    trauma: 0.35
+  # Wie viele Vorkandidaten pro Kategorie an die KI gehen
+  candidates_per_category:
+    hip_preservation: 40
+    hip_general: 30
+    trauma: 40
+
+voice:
+  # Gratis-Stimmen (edge-tts). Liste: `edge-tts --list-voices | grep en-`
+  name: "en-GB-RyanNeural"
+  rate: "+0%"
+  # Fallback, falls edge-tts ausfällt (Open Source, läuft offline): https://rhasspy.github.io/piper-samples/
+  fallback_voice: "en_US-ryan-high"
+
+llm:
+  # Gratis über Google AI Studio (GEMINI_API_KEY). Modelle werden der Reihe nach probiert.
+  gemini_models: ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"]
+  # Fallback ohne eigenen Key: GitHub Models (GITHUB_TOKEN), gratis mit kleineren Limits
+  github_model: "openai/gpt-4.1"
+
+email:
+  enabled: true
+  attach_mp3: true

@@ -1,0 +1,56 @@
+name: Ortho Weekly
+
+on:
+  schedule:
+    - cron: "0 4 * * 0"   # jeden Sonntag 04:00 UTC (05:00 Winterzeit / 06:00 Sommerzeit Zürich)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur Auswahl + Skript (kein Audio, kein Versand)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: ortho-weekly
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Episode erstellen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m src.main ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Skript als Artefakt sichern
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ortho-weekly-output
+          path: out/*.txt
+          if-no-files-found: ignore
+      - name: Episode und Feed committen
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "ortho-weekly-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes docs
+          git diff --cached --quiet || git commit -m "Episode $(date -u +%G-W%V)"
+          git push
