@@ -57,8 +57,12 @@ def select(candidates: list[dict]) -> list[dict]:
               .replace("{{N}}", str(settings["total_papers"]))
               .replace("{{WEIGHTS}}", weights)
               .replace("{{CANDIDATES}}", "\n".join(lines)))
-    result = llm.complete_json(prompt, max_tokens=8000)
-    picks = result.get("selected", result) if isinstance(result, dict) else result
+    try:
+        result = llm.complete_json(prompt, max_tokens=8000)
+        picks = result.get("selected", result) if isinstance(result, dict) else result
+    except Exception as e:
+        print(f"[rank] KI-Auswahl fehlgeschlagen ({str(e)[:200]}) -> Heuristik-Auswahl")
+        picks = []
     by_id = {a["pmid"]: a for a in candidates}
     chosen = []
     for p in picks:

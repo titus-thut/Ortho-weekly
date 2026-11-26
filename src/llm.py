@@ -37,9 +37,10 @@ def _gemini(prompt: str, max_tokens: int) -> str:
                 return "".join(p.get("text", "") for p in parts if not p.get("thought"))
             last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
             print(f"[llm] {last_err}")
-            if r.status_code == 404:
-                break  # Modell existiert nicht (mehr) -> nächstes probieren
-            time.sleep(20 * (attempt + 1))
+            if r.status_code in (400, 403, 404):
+                break  # Modell nicht verfügbar -> nächstes probieren
+            if attempt < 2:
+                time.sleep(30 * (attempt + 1))  # 503/429: überlastet -> warten
     raise RuntimeError(f"Gemini fehlgeschlagen: {last_err}")
 
 
@@ -77,11 +78,20 @@ def parse_json(text: str):
     return json.loads(text[start:])
 
 
+def _call(prompt: str, max_tokens: int) -> str:
+    """Gemini zuerst; wenn alle Gemini-Modelle scheitern, GitHub Models als Fallback."""
+    if provider() == "gemini":
+        try:
+            return _gemini(prompt, max_tokens)
+        except Exception as e:
+            print(f"[llm] Gemini nicht verfügbar ({str(e)[:200]}) -> Fallback GitHub Models")
+    return _github(prompt, max_tokens)
+
+
 def complete_json(prompt: str, max_tokens: int = 16000):
-    fn = _gemini if provider() == "gemini" else _github
-    raw = fn(prompt, max_tokens)
+    raw = _call(prompt, max_tokens)
     try:
         return parse_json(raw)
     except json.JSONDecodeError:
         print("[llm] Ungültiges JSON, zweiter Versuch …")
-        return parse_json(fn(prompt + "\n\nReturn ONLY valid JSON.", max_tokens))
+        return parse_json(_call(prompt + "\n\nReturn ONLY valid JSON.", max_tokens))
