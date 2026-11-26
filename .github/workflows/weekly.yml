@@ -2,7 +2,7 @@ name: Ortho Weekly
 
 on:
   schedule:
-    - cron: "0 4 * * 0"   # jeden Sonntag 04:00 UTC (05:00 Winterzeit / 06:00 Sommerzeit Zürich)
+    - cron: "0 4 * * 0"   # jeden Sonntag 04:00 UTC = 05:00 Uhr Zürich (Sommerzeit 06:00)
   workflow_dispatch:
     inputs:
       dry_run:
