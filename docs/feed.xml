@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ortho Weekly – Hip Preservation, Hip &amp; Trauma</title>
+    <link>https://titus-thut.github.io/Ortho-weekly/</link>
+    <description>Weekly briefing on the most important new papers in hip preservation surgery, hip surgery and orthopaedic trauma.</description>
+    <language>en</language>
+    <itunes:author>Ortho Weekly</itunes:author>
+    <itunes:image href="https://titus-thut.github.io/Ortho-weekly/cover.png"/>
+    <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>2026-W48 – Ortho Weekly: Hip Preservation, Trauma and Arthroplasty Updates</title>
+      <description>1. Fujii M et al. Predictors of Osteoarthritis Progression After Transposition Osteotomy of the Acetabulum in Dysplastic Hips With No or Mild Osteoarthritis: A Minimum 10-Year Follow-Up Study. J Arthroplasty. PMID 43072662. doi:10.1016/j.arth.2026.11.097
+   Take-home: Preoperative Tönnis grade one, higher body mass index, femoral head morphology, and lower postoperative anterior wall coverage independently predict osteoarthritis progression after transposition osteotomy of the acetabulum.
+2. Sparks CA et al. Men and Women With Borderline Hip Dysplasia Achieve Similar Outcomes and Survivorship After Hip Arthroscopy: A Propensity-Matched Study at a Minimum 5-Year Follow-Up. Arthroscopy. PMID 43085301. doi:10.1002/arj.70705
+   Take-home: Sex alone does not influence outcomes after hip arthroscopy in borderline hip dysplasia, as men and women achieve comparable pain and functional survivorship despite baseline anatomical differences.
+3. Shehata M et al. Surgical approach impacts patient-reported symptoms following arthroplasty for femoral neck fractures. Bone Jt Open. PMID 43075676. doi:10.1302/2633-1462.711.BJO-2025-0174.R1
+   Take-home: The posterior approach for arthroplasty after a displaced femoral neck fracture yields better one-year functional symptom scores but carries an increased risk of dislocation.
+4. Almaat A et al. Reported mortality benefit of early surgery not reproduced in hip fracture with myocardial injury. Injury. PMID 43084971. doi:10.1016/j.injury.2026.113915
+   Take-home: Accelerated surgery within the first three days for hip fracture patients with myocardial injury confers no survival advantage, allowing safe time for cardiac optimisation.
+5. Park I et al. A guide-track reduction technique for percutaneous fixation of transverse patella fractures: A comparative study with open plate fixation. Orthop Traumatol Surg Res. PMID 43085547. doi:10.1016/j.otsr.2026.105039
+   Take-home: The guide-track percutaneous technique for transverse patella fractures offers significantly shorter operative times and smaller incisions while maintaining acceptable articular reduction.
+6. Walter N et al. Fragility-associated nonunion represents a distinct biological phenotype compared with trauma-associated nonunion: a retrospective cohort study of 213 consecutive cases. Eur J Trauma Emerg Surg. PMID 43083901. doi:10.1007/s00068-026-03381-4
+   Take-home: Fragility-associated nonunions represent a distinct systemic phenotype driven by comorbidities rather than local infection, supporting tailored management strategies.
+7. Sucher JF et al. Hidden in plain sight: a comprehensive analysis of missed rib fractures across five anatomic sectors of the chest wall. Eur J Trauma Emerg Surg. PMID 43084055. doi:10.1007/s00068-026-03399-8
+   Take-home: Initial radiologist chest C.T. reads miss nearly twenty-five percent of rib fractures, necessitating systematic trauma surgeon secondary review.</description>
+      <content:encoded><![CDATA[<pre>1. Fujii M et al. Predictors of Osteoarthritis Progression After Transposition Osteotomy of the Acetabulum in Dysplastic Hips With No or Mild Osteoarthritis: A Minimum 10-Year Follow-Up Study. J Arthroplasty. PMID 43072662. doi:10.1016/j.arth.2026.11.097
+   Take-home: Preoperative Tönnis grade one, higher body mass index, femoral head morphology, and lower postoperative anterior wall coverage independently predict osteoarthritis progression after transposition osteotomy of the acetabulum.
+2. Sparks CA et al. Men and Women With Borderline Hip Dysplasia Achieve Similar Outcomes and Survivorship After Hip Arthroscopy: A Propensity-Matched Study at a Minimum 5-Year Follow-Up. Arthroscopy. PMID 43085301. doi:10.1002/arj.70705
+   Take-home: Sex alone does not influence outcomes after hip arthroscopy in borderline hip dysplasia, as men and women achieve comparable pain and functional survivorship despite baseline anatomical differences.
+3. Shehata M et al. Surgical approach impacts patient-reported symptoms following arthroplasty for femoral neck fractures. Bone Jt Open. PMID 43075676. doi:10.1302/2633-1462.711.BJO-2025-0174.R1
+   Take-home: The posterior approach for arthroplasty after a displaced femoral neck fracture yields better one-year functional symptom scores but carries an increased risk of dislocation.
+4. Almaat A et al. Reported mortality benefit of early surgery not reproduced in hip fracture with myocardial injury. Injury. PMID 43084971. doi:10.1016/j.injury.2026.113915
+   Take-home: Accelerated surgery within the first three days for hip fracture patients with myocardial injury confers no survival advantage, allowing safe time for cardiac optimisation.
+5. Park I et al. A guide-track reduction technique for percutaneous fixation of transverse patella fractures: A comparative study with open plate fixation. Orthop Traumatol Surg Res. PMID 43085547. doi:10.1016/j.otsr.2026.105039
+   Take-home: The guide-track percutaneous technique for transverse patella fractures offers significantly shorter operative times and smaller incisions while maintaining acceptable articular reduction.
+6. Walter N et al. Fragility-associated nonunion represents a distinct biological phenotype compared with trauma-associated nonunion: a retrospective cohort study of 213 consecutive cases. Eur J Trauma Emerg Surg. PMID 43083901. doi:10.1007/s00068-026-03381-4
+   Take-home: Fragility-associated nonunions represent a distinct systemic phenotype driven by comorbidities rather than local infection, supporting tailored management strategies.
+7. Sucher JF et al. Hidden in plain sight: a comprehensive analysis of missed rib fractures across five anatomic sectors of the chest wall. Eur J Trauma Emerg Surg. PMID 43084055. doi:10.1007/s00068-026-03399-8
+   Take-home: Initial radiologist chest C.T. reads miss nearly twenty-five percent of rib fractures, necessitating systematic trauma surgeon secondary review.</pre>]]></content:encoded>
+      <enclosure url="https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W48/ortho-weekly-2026-W48.mp3" length="5594732" type="audio/mpeg"/>
+      <guid isPermaLink="false">ortho-weekly-2026-W48</guid>
+      <pubDate>Thu, 26 Nov 2026 16:02:22 +0000</pubDate>
+      <itunes:duration>00:11:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
