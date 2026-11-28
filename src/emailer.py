@@ -32,7 +32,10 @@ def _html(ep: dict) -> str:
             f"Zusammenfassungen können Fehler enthalten. Für klinische Entscheide bitte das Original lesen.</p></div>")
 
 
-def send(ep: dict, mp3: Path | None) -> None:
+MAX_ATTACHMENT = 18 * 1024 * 1024  # Gmail erlaubt 25 MB inkl. Kodierung (+33%)
+
+
+def _send(subject: str, text: str, html: str, mp3: Path | None) -> None:
     user = os.environ.get("GMAIL_USER")
     pw = os.environ.get("GMAIL_APP_PASSWORD")
     to = os.environ.get("MAIL_TO") or user
@@ -40,16 +43,36 @@ def send(ep: dict, mp3: Path | None) -> None:
         print("[email] GMAIL_USER/GMAIL_APP_PASSWORD fehlen, E-Mail übersprungen.")
         return
     msg = EmailMessage()
-    msg["Subject"] = f"Ortho Weekly – {ep['week']}: {ep.get('title', '')}"
+    msg["Subject"] = subject
     msg["From"] = user
     msg["To"] = to
-    from .publish import shownotes_text
-    msg.set_content(shownotes_text(ep))
-    msg.add_alternative(_html(ep), subtype="html")
+    msg.set_content(text)
+    msg.add_alternative(html, subtype="html")
     settings = config.load("settings")["email"]
-    if mp3 and settings.get("attach_mp3") and mp3.stat().st_size < 20 * 1024 * 1024:
-        msg.add_attachment(mp3.read_bytes(), maintype="audio", subtype="mpeg", filename=mp3.name)
+    if mp3 and settings.get("attach_mp3"):
+        if mp3.stat().st_size < MAX_ATTACHMENT:
+            msg.add_attachment(mp3.read_bytes(), maintype="audio", subtype="mpeg", filename=mp3.name)
+        else:
+            print(f"[email] MP3 zu gross für Anhang ({mp3.stat().st_size / 1e6:.1f} MB), nur Link")
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(user, pw)
         s.send_message(msg)
     print(f"[email] gesendet an {to}")
+
+
+def send(ep: dict, mp3: Path | None) -> None:
+    from .publish import shownotes_text
+    _send(f"Ortho Weekly – {ep['week']}: {ep.get('title', '')}", shownotes_text(ep), _html(ep), mp3)
+
+
+def send_special(ep: dict, mp3: Path | None) -> None:
+    feed = f"{pages_url()}/feed.xml"
+    minutes = ep.get("duration", 0) / 60
+    text = (f"{ep['title']}\n\n{ep.get('description', '')}\n\n"
+            f"Anhören (MP3, {minutes:.0f} Min.): {ep['audio_url']}\nPodcast-Feed: {feed}\n")
+    html = (f"<div style='font-family:Arial,sans-serif;max-width:680px'>"
+            f"<h2>Ortho Weekly – Special Edition</h2><p><b>{escape(ep['title'])}</b></p>"
+            f"<p>{escape(ep.get('description', ''))}</p>"
+            f"<p>🎧 <a href='{ep['audio_url']}'>Folge anhören (MP3, {minutes:.0f} Min.)</a> · "
+            f"Podcast-Feed: <a href='{feed}'>{feed}</a></p></div>")
+    _send(f"Ortho Weekly {ep['title']}", text, html, mp3)

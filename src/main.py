@@ -26,6 +26,13 @@ def main() -> None:
     config.OUT.mkdir(exist_ok=True)
 
     by_cat = fetch.collect(today)
+    # Papers, die schon in einer früheren Folge vorkamen, nicht nochmals bringen
+    covered = {p["pmid"] for f in config.EPISODES.glob("*.json")
+               for p in json.loads(f.read_text(encoding="utf-8")).get("papers", [])}
+    if covered:
+        before = sum(len(v) for v in by_cat.values())
+        by_cat = {k: [a for a in v if a["pmid"] not in covered] for k, v in by_cat.items()}
+        print(f"[fetch] {before - sum(len(v) for v in by_cat.values())} schon besprochene Papers ausgeschlossen")
     candidates = rank.preselect(by_cat)
     print(f"[rank] {len(candidates)} Vorkandidaten an die KI")
     papers = rank.select(candidates)

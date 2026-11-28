@@ -40,6 +40,18 @@ def save_episode(ep: dict) -> Path:
     return path
 
 
+def specials_dir() -> Path:
+    # Unterordner: wird vom Wochen-Rückblick (episodes/*.json) bewusst nicht erfasst
+    return config.EPISODES / "specials"
+
+
+def save_special(ep: dict) -> Path:
+    specials_dir().mkdir(parents=True, exist_ok=True)
+    path = specials_dir() / f"{ep['id']}.json"
+    path.write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
 def shownotes_text(ep: dict) -> str:
     lines = []
     for i, p in enumerate(ep["papers"], 1):
@@ -59,20 +71,32 @@ def _hms(sec: float) -> str:
 def build_feed() -> Path:
     pod = config.load("settings")["podcast"]
     eps = []
-    for f in sorted(config.EPISODES.glob("*.json"), reverse=True):
+    files = list(config.EPISODES.glob("*.json")) + list(specials_dir().glob("*.json"))
+    for f in files:
         ep = json.loads(f.read_text(encoding="utf-8"))
         if ep.get("audio_url"):
             eps.append(ep)
+    eps.sort(key=lambda e: e["published"], reverse=True)
     items = []
     for ep in eps[:100]:
-        pub = datetime.fromisoformat(ep["published"]).replace(tzinfo=timezone.utc)
-        desc = escape(shownotes_text(ep))
+        pub = datetime.fromisoformat(ep["published"])
+        if pub.tzinfo is None:
+            pub = pub.replace(tzinfo=timezone.utc)
+        if ep.get("special"):
+            title = ep["title"]
+            desc = escape(ep.get("description", ""))
+            guid = f"ortho-weekly-special-{ep['id']}"
+        else:
+            title = ep["week"] + " – " + ep.get("title", "")
+            desc = escape(shownotes_text(ep))
+            # Datum in der guid: eine neu erstellte Wochenfolge gilt in Podcast-Apps sicher als neu
+            guid = f"ortho-weekly-{ep['week']}-{ep['published'][:10]}"
         items.append(f"""    <item>
-      <title>{escape(ep['week'] + ' – ' + ep.get('title', ''))}</title>
+      <title>{escape(title)}</title>
       <description>{desc}</description>
       <content:encoded><![CDATA[<pre>{desc}</pre>]]></content:encoded>
       <enclosure url="{escape(ep['audio_url'])}" length="{ep.get('audio_bytes', 0)}" type="audio/mpeg"/>
-      <guid isPermaLink="false">ortho-weekly-{ep['week']}</guid>
+      <guid isPermaLink="false">{guid}</guid>
       <pubDate>{format_datetime(pub)}</pubDate>
       <itunes:duration>{_hms(ep.get('duration', 0))}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>

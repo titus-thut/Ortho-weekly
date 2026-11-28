@@ -1,0 +1,68 @@
+name: Ortho Weekly Special
+
+on:
+  schedule:
+    # Uhrzeit in UTC: 03:23 UTC = 04:23 Uhr Zürich (Winterzeit). Daten siehe config/specials.yaml
+    - cron: "23 3 30 11 *"   # Mo 30.11. – Special Edition 1/3
+    - cron: "23 3 1 12 *"    # Di 01.12. – Special Edition 2/3
+    - cron: "23 3 2 12 *"    # Mi 02.12. – Special Edition 3/3
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Folge, z.B. sems-1 (leer = heute fällige Folge)"
+        type: string
+        default: ""
+      test:
+        description: "Nur MP3 erzeugen und als Artefakt ablegen (nichts veröffentlichen)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ortho-weekly
+  cancel-in-progress: false
+
+jobs:
+  special:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: ffmpeg installieren
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Special Edition erstellen
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EDITION: ${{ inputs.edition }}
+          TEST: ${{ inputs.test }}
+        run: |
+          args=""
+          if [ -n "$EDITION" ]; then args="$args --edition $EDITION"; fi
+          if [ "$TEST" = "true" ]; then args="$args --test"; fi
+          python -m src.special $args
+      - name: Test-MP3s als Artefakt ablegen
+        if: ${{ inputs.test }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: special-editions-test
+          path: out/*.mp3
+          retention-days: 7
+      - name: Episode und Feed committen
+        if: ${{ !inputs.test }}
+        run: |
+          git config user.name "ortho-weekly-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes docs
+          git diff --cached --quiet || git commit -m "Special Edition $(date -u +%F)"
+          git pull --rebase origin main
+          git push

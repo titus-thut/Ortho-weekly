@@ -41,35 +41,65 @@ def _piper(text: str, path: Path, voice: str) -> None:
     wav.unlink()
 
 
-def synthesize(sections: list[str], out_mp3: Path) -> float:
-    """Erzeugt ein MP3 aus den Abschnitten, gibt die Dauer in Sekunden zurück."""
+def _silence(work: Path, seconds: float) -> Path:
+    path = work / f"silence_{seconds:.2f}.mp3"
+    if not path.exists():
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                        "anullsrc=r=24000:cl=mono", "-t", f"{seconds:.2f}", "-c:a", "libmp3lame",
+                        "-b:a", "48k", str(path)], check=True)
+    return path
+
+
+def synthesize(sections: list[str | float], out_mp3: Path, voices: list[str] | None = None,
+               rate: str | None = None, fallback_voice: str | None = None,
+               gap: float = 1.2) -> float:
+    """Erzeugt ein MP3 aus den Abschnitten und gibt die Dauer in Sekunden zurück.
+
+    Ein Text-Abschnitt wird vorgelesen, eine Zahl bedeutet Stille in Sekunden (z.B. Denkpause).
+    Zwischen zwei Text-Abschnitten kommt automatisch eine kurze Pause (`gap`).
+    Die Stimmen in `voices` werden der Reihe nach probiert, zuletzt Piper (offline).
+    """
     v = config.load("settings")["voice"]
-    work = out_mp3.parent / "tts_parts"
+    voices = voices or [v["name"]]
+    rate = rate or v.get("rate", "+0%")
+    fallback_voice = fallback_voice or v.get("fallback_voice", "en_US-ryan-high")
+    work = out_mp3.parent / f"tts_{out_mp3.stem}"
     work.mkdir(parents=True, exist_ok=True)
-    parts = [work / f"part_{i:02d}.mp3" for i in range(len(sections))]
-    try:
-        for text, p in zip(sections, parts):
-            asyncio.run(_speak(text, p, v["name"], v.get("rate", "+0%")))
-    except RuntimeError as e:
-        # Einheitliche Stimme: dann die ganze Folge mit Piper erzeugen
-        print(f"[tts] edge-tts nicht verfügbar ({e}) -> Fallback Piper")
-        for text, p in zip(sections, parts):
-            _piper(text, p, v.get("fallback_voice", "en_US-ryan-high"))
-    # Kurze Pause zwischen den Abschnitten
-    pause = work / "pause.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
-                    "anullsrc=r=24000:cl=mono", "-t", "1.2", "-c:a", "libmp3lame",
-                    "-b:a", "48k", str(pause)], check=True)
+    texts = [(i, s) for i, s in enumerate(sections) if isinstance(s, str)]
+    part = {i: work / f"part_{i:03d}.mp3" for i, _ in texts}
+
+    used = None
+    for voice in voices:  # einheitliche Stimme: bei einem Fehler die ganze Folge mit der nächsten
+        try:
+            for i, text in texts:
+                asyncio.run(_speak(text, part[i], voice, rate))
+            used = voice
+            break
+        except RuntimeError as e:
+            print(f"[tts] Stimme {voice} nicht verfügbar ({e})")
+    if used is None:
+        print(f"[tts] edge-tts nicht verfügbar -> Fallback Piper ({fallback_voice})")
+        for i, text in texts:
+            _piper(text, part[i], fallback_voice)
+        used = f"piper:{fallback_voice}"
+    print(f"[tts] Stimme: {used}, {len(texts)} Abschnitte")
+
+    entries: list[Path] = []
+    prev_text = False
+    for i, s in enumerate(sections):
+        if isinstance(s, str):
+            if prev_text and gap > 0:
+                entries.append(_silence(work, gap))
+            entries.append(part[i])
+            prev_text = True
+        else:
+            entries.append(_silence(work, float(s)))
+            prev_text = False
     listfile = work / "list.txt"
-    entries = []
-    for i, p in enumerate(parts):
-        if i:
-            entries.append(f"file '{pause.resolve()}'")
-        entries.append(f"file '{p.resolve()}'")
-    listfile.write_text("\n".join(entries), encoding="utf-8")
+    listfile.write_text("\n".join(f"file '{p.resolve()}'" for p in entries), encoding="utf-8")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
                     "-i", str(listfile), "-ar", "24000", "-ac", "1", "-c:a", "libmp3lame",
-                    "-b:a", "64k", str(out_mp3)], check=True)
+                    "-b:a", "48k", str(out_mp3)], check=True)
     dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "default=nw=1:nk=1", str(out_mp3)],
                          capture_output=True, text=True, check=True).stdout.strip()

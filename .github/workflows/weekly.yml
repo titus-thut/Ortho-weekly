@@ -55,4 +55,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add episodes docs
           git diff --cached --quiet || git commit -m "Episode $(date -u +%G-W%V)"
+          git pull --rebase origin main
           git push

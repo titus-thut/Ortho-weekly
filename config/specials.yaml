@@ -1,0 +1,31 @@
+# Special Editions: fertige Audioskripte, die an einem bestimmten Tag (Datum in Zürich)
+# 1:1 vorgelesen und im Podcast-Feed sowie per E-Mail veröffentlicht werden.
+# Die Uhrzeit steht in .github/workflows/special.yml (cron, in UTC).
+
+voice:
+  # Wird der Reihe nach probiert, bis eine Stimme funktioniert (alle gratis via edge-tts).
+  names: ["de-DE-FlorianMultilingualNeural", "de-DE-ConradNeural", "de-CH-JanNeural"]
+  rate: "+0%"
+  # Letzter Ausweg, offline im Runner (Open Source)
+  fallback_voice: "de_DE-thorsten-high"
+
+think_pause_seconds: 10       # Stille nach jedem "Denk kurz nach."
+think_marker: "Denk kurz nach"
+paragraph_pause_seconds: 0.8  # Stille zwischen zwei Absätzen
+
+editions:
+  - id: sems-1
+    date: 2026-11-30
+    file: specials/sems-folge1.txt.gz
+    title: "Special Edition 1/3 – SEMS: Bewegungsapparat, Verletzungen und Rehabilitation"
+    description: "Lernfolge 1 von 3 für die Schwerpunktprüfung Sport- und Bewegungsmedizin (Block A): Sprunggelenk und Fuss, Knie, Hüfte und Leiste, Schulter, Ellbogen und Hand, Muskel und Knochen, Kopf und Wirbelsäule, Rehabilitation und Return to Sport."
+  - id: sems-2
+    date: 2026-12-01
+    file: specials/sems-folge2.txt.gz
+    title: "Special Edition 2/3 – SEMS: Innere Medizin – Herz, Lunge, Blut und Notfälle"
+    description: "Lernfolge 2 von 3 für die Schwerpunktprüfung Sport- und Bewegungsmedizin (Block B): EKG des Athleten und Ergometrie, plötzlicher Herztod und Kardiomyopathien, Asthma und Allergie, Eisen und Blut, Magen-Darm, Infekte, Stoffwechsel und Medikamente."
+  - id: sems-3
+    date: 2026-12-02
+    file: specials/sems-folge3.txt.gz
+    title: "Special Edition 3/3 – SEMS: Leistungsphysiologie, Umwelt und andere Gebiete"
+    description: "Lernfolge 3 von 3 für die Schwerpunktprüfung Sport- und Bewegungsmedizin (Blöcke C und D): Laktat, Spiroergometrie, Training, Hitze, Kälte und Höhe, Ernährung, Frau und Sport, Kinder, Doping, Para-Sport, Tauchen, Zähne, Psyche, Sportanlässe sowie grosse Repetition und Tipps für die mündliche Prüfung."
