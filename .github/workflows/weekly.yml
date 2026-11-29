@@ -2,7 +2,9 @@ name: Ortho Weekly
 
 on:
   schedule:
-    - cron: "0 4 * * 0"   # jeden Sonntag 04:00 UTC = 05:00 Uhr Zürich (Sommerzeit 06:00)
+    # Nicht zur vollen Stunde: dann verzögert GitHub geplante Läufe am stärksten.
+    - cron: "17 3 * * 0"   # Sonntag 03:17 UTC = 04:17 Uhr Zürich (Sommerzeit 05:17)
+    - cron: "47 5 * * 0"   # Ersatzlauf 06:47 Zürich – tut nichts, wenn die Folge schon erschienen ist
   workflow_dispatch:
     inputs:
       dry_run:
@@ -24,6 +26,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # neuester Stand, damit ein Ersatzlauf eine schon erschienene Folge erkennt
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,7 +44,7 @@ jobs:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m src.main ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python -m src.main ${{ inputs.dry_run && '--dry-run' || '' }} ${{ github.event_name == 'schedule' && '--skip-if-done' || '' }}
       - name: Skript als Artefakt sichern
         if: always()
         uses: actions/upload-artifact@v4

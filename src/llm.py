@@ -30,11 +30,24 @@ def _gemini(prompt: str, max_tokens: int) -> str:
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(3):
-            r = requests.post(url, params={"key": key}, json=body, timeout=300)
+            try:
+                r = requests.post(url, params={"key": key}, json=body, timeout=240)
+            except requests.RequestException as e:
+                # Zeitüberschreitung/Verbindungsfehler: Modell hängt -> nächstes Modell
+                last_err = f"{model}: {e.__class__.__name__}"
+                print(f"[llm] {last_err}")
+                break
             if r.status_code == 200:
-                data = r.json()
-                parts = data["candidates"][0]["content"]["parts"]
-                return "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                try:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                    if text.strip():
+                        return text
+                    last_err = f"{model}: leere Antwort"
+                except (ValueError, KeyError, IndexError) as e:
+                    last_err = f"{model}: ungültige Antwort ({e.__class__.__name__})"
+                print(f"[llm] {last_err}")
+                continue
             last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
             print(f"[llm] {last_err}")
             if r.status_code in (400, 403, 404):
@@ -57,15 +70,23 @@ def _github(prompt: str, max_tokens: int) -> str:
         "response_format": {"type": "json_object"},
     }
     for attempt in range(3):
-        r = requests.post(
-            "https://models.github.ai/inference/chat/completions",
-            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-            json=body, timeout=300,
-        )
-        if r.status_code == 200:
-            return r.json()["choices"][0]["message"]["content"]
-        print(f"[llm] GitHub Models HTTP {r.status_code} {r.text[:300]}")
-        time.sleep(30 * (attempt + 1))
+        try:
+            r = requests.post(
+                "https://models.github.ai/inference/chat/completions",
+                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                json=body, timeout=240,
+            )
+            if r.status_code == 200:
+                text = r.json()["choices"][0]["message"]["content"]
+                if text and text.strip():
+                    return text
+                print("[llm] GitHub Models: leere Antwort")
+            else:
+                print(f"[llm] GitHub Models HTTP {r.status_code} {r.text[:300]}")
+        except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as e:
+            print(f"[llm] GitHub Models Fehler: {e.__class__.__name__}: {str(e)[:200]}")
+        if attempt < 2:
+            time.sleep(30 * (attempt + 1))
     raise RuntimeError("GitHub Models fehlgeschlagen")
 
 

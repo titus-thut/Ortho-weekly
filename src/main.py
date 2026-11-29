@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from . import config, fetch, publish, rank, script
 
@@ -18,12 +18,21 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-email", action="store_true")
     ap.add_argument("--date", help="Stichtag YYYY-MM-DD (Standard: heute)")
+    ap.add_argument("--skip-if-done", action="store_true",
+                    help="nichts tun, wenn die Folge dieser Woche in den letzten 20 h erschienen ist (Ersatzlauf)")
     args = ap.parse_args()
 
     today = date.fromisoformat(args.date) if args.date else date.today()
     iso = today.isocalendar()
     week_id = f"{iso.year}-W{iso.week:02d}"
     config.OUT.mkdir(exist_ok=True)
+
+    existing = config.EPISODES / f"{week_id}.json"
+    if args.skip_if_done and existing.exists():
+        published = datetime.fromisoformat(json.loads(existing.read_text(encoding="utf-8"))["published"])
+        if datetime.now(timezone.utc) - published < timedelta(hours=20):
+            print(f"[main] Folge {week_id} ist bereits erschienen ({published:%d.%m. %H:%M} UTC) – nichts zu tun.")
+            return
 
     by_cat = fetch.collect(today)
     # Papers, die schon in einer früheren Folge vorkamen, nicht nochmals bringen
