@@ -1,15 +1,7 @@
 name: Ortho Weekly Special
 
 on:
-  schedule:
-    # Uhrzeit in UTC: 03:23 UTC = 04:23 Uhr Zürich (Winterzeit). Daten siehe config/specials.yaml
-    - cron: "23 3 30 11 *"   # Mo 30.11. – Special Edition 1/3
-    - cron: "23 3 1 12 *"    # Di 01.12. – Special Edition 2/3
-    - cron: "23 3 2 12 *"    # Mi 02.12. – Special Edition 3/3
-    # Ersatzläufe 06:53 Zürich – tun nichts, wenn die Folge schon erschienen ist
-    - cron: "53 5 30 11 *"
-    - cron: "53 5 1 12 *"
-    - cron: "53 5 2 12 *"
+  # Keine geplanten Läufe mehr (Special Editions abgesagt). Nur manueller Start.
   workflow_dispatch:
     inputs:
       edition:

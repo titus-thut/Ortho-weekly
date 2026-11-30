@@ -2,24 +2,14 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ortho Weekly – Hip Preservation, Hip &amp; Trauma</title>
-    <link>https://titus-thut.github.io/Ortho-weekly/</link>
+    <link>https://titus-thut.github.io/ortho-weekly/</link>
     <description>Weekly briefing on the most important new papers in hip preservation surgery, hip surgery and orthopaedic trauma.</description>
     <language>en</language>
     <itunes:author>Ortho Weekly</itunes:author>
-    <itunes:image href="https://titus-thut.github.io/Ortho-weekly/cover.png"/>
+    <itunes:image href="https://titus-thut.github.io/ortho-weekly/cover.png"/>
     <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <item>
-      <title>Special Edition 1/3 – SEMS: Bewegungsapparat, Verletzungen und Rehabilitation</title>
-      <description>Lernfolge 1 von 3 für die Schwerpunktprüfung Sport- und Bewegungsmedizin (Block A): Sprunggelenk und Fuss, Knie, Hüfte und Leiste, Schulter, Ellbogen und Hand, Muskel und Knochen, Kopf und Wirbelsäule, Rehabilitation und Return to Sport.</description>
-      <content:encoded><![CDATA[<pre>Lernfolge 1 von 3 für die Schwerpunktprüfung Sport- und Bewegungsmedizin (Block A): Sprunggelenk und Fuss, Knie, Hüfte und Leiste, Schulter, Ellbogen und Hand, Muskel und Knochen, Kopf und Wirbelsäule, Rehabilitation und Return to Sport.</pre>]]></content:encoded>
-      <enclosure url="https://github.com/titus-thut/Ortho-weekly/releases/download/special-sems-1/ortho-weekly-special-sems-1.mp3" length="13871180" type="audio/mpeg"/>
-      <guid isPermaLink="false">ortho-weekly-special-sems-1</guid>
-      <pubDate>Mon, 30 Nov 2026 14:04:39 +0000</pubDate>
-      <itunes:duration>00:38:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
     <item>
       <title>2026-W48 – Ortho Weekly: Hip Preservation, Trauma, and Registry Insights</title>
       <description>1. Addar A et al. Risk Factors for Contralateral Slipped Capital Femoral Epiphysis: Systematic Review and Meta-Analysis of Observational Studies. J Pediatr Orthop. PMID 43097130. doi:10.1097/BPO.0000000000003544

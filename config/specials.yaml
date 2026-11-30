@@ -2,6 +2,9 @@
 # 1:1 vorgelesen und im Podcast-Feed sowie per E-Mail veröffentlicht werden.
 # Die Uhrzeit steht in .github/workflows/special.yml (cron, in UTC).
 
+# Abgeschaltet: Die SEMS-Lernfolgen wurden abgesagt (30.11.2026). Ohne --edition passiert nichts.
+active: false
+
 voice:
   # Wird der Reihe nach probiert, bis eine Stimme funktioniert (alle gratis via edge-tts).
   names: ["de-DE-FlorianMultilingualNeural", "de-DE-ConradNeural", "de-CH-JanNeural"]

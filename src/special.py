@@ -96,6 +96,9 @@ def main() -> None:
             raise SystemExit(f"Unbekannte Special Edition: {args.edition}")
     elif args.test:
         chosen = editions
+    elif not spec.get("active", True):
+        print("[special] Special Editions sind abgeschaltet (config/specials.yaml: active: false) – nichts zu tun.")
+        return
     else:
         today = date.fromisoformat(args.date) if args.date else datetime.now(ZURICH).date()
         chosen = [e for e in editions if _date(e["date"]) == today]
