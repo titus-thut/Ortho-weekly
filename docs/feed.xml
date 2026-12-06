@@ -2,14 +2,50 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ortho Weekly – Hip Preservation, Hip &amp; Trauma</title>
-    <link>https://titus-thut.github.io/ortho-weekly/</link>
+    <link>https://titus-thut.github.io/Ortho-weekly/</link>
     <description>Weekly briefing on the most important new papers in hip preservation surgery, hip surgery and orthopaedic trauma.</description>
     <language>en</language>
     <itunes:author>Ortho Weekly</itunes:author>
-    <itunes:image href="https://titus-thut.github.io/ortho-weekly/cover.png"/>
+    <itunes:image href="https://titus-thut.github.io/Ortho-weekly/cover.png"/>
     <itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>2026-W49 – Fix and Replace at 20 Years, Cefazolin Trials, and PAO Rehab</title>
+      <description>1. Eelsing R et al. Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial. J Bone Joint Surg Am. PMID 43118248. doi:10.2106/JBJS.26.00508
+   Take-home: A single preoperative dose of cefazolin does not reduce surgical site infection rates following hardware removal below the knee or from the patella.
+2. Scott G et al. Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthroplasty ('fix and replace') for complex acetabular fractures. Bone Joint J. PMID 43112909. doi:10.1302/0301-620X.108B12.BJJ-2026-0300.R1
+   Take-home: Combined acute acetabular fixation and total hip arthroplasty achieves twenty-year implant survival of eighty percent with excellent functional scores in complex fractures.
+3. Leopold VJ et al. Shortening Toe-Touch Weight Bearing from 6 to 4 Weeks Was Not Associated with Loss of Acetabular Correction After Periacetabular Osteotomy: A Prospective Comparative Cohort Study. JB JS Open Access. PMID 43129846. doi:10.2106/JBJS.OA.26.00226
+   Take-home: Shortening post-operative toe-touch weight bearing from six to four weeks after periacetabular osteotomy maintains acetabular correction without increasing complications.
+4. Yang X et al. Preperitoneal pelvic packing versus angioembolization for haemodynamically unstable pelvic fractures: a systematic review and meta-analysis. Injury. PMID 43131868. doi:10.1016/j.injury.2026.113925
+   Take-home: All-cause mortality is comparable between preperitoneal packing and angioembolization for unstable pelvic fractures, with observed variations driven by patient selection and intervention sequencing.
+5. Shah H et al. Does Early-Stage Perfusion MRI Correlate With Femoral Head Deformity When Legg-Calve-Perthes Disease Heals? Multicenter Prospective Study of Children Between Ages 6 to 8 Treated With Containment Surgery. J Pediatr Orthop. PMID 43142677. doi:10.1097/BPO.0000000000003556
+   Take-home: Early epiphyseal hypo-perfusion on perfusion MRI correlates only weakly with healed femoral head deformity after containment surgery for Perthes disease.
+6. Boissonneault A et al. The association between radiation therapy for heterotopic ossification prophylaxis and surgical site infection after acetabular surgery. J Orthop Trauma. PMID 43138551. doi:10.1097/BOT.0000000000003324
+   Take-home: Prophylactic radiation therapy for heterotopic ossification does not increase the risk of surgical site infection or reoperation after acetabular fracture surgery.
+7. Maldonado DR et al. Improved 2-Year Outcome After Acetabular Labral Reconstruction Using All-Suture Knotless Anchors Comparable With a Propensity-Matched Benchmark Primary Labral Repair Control Group. Arthroscopy. PMID 43123661. doi:10.1002/arj.70719
+   Take-home: Primary acetabular labral reconstruction using all-suture knotless anchors provides two-year clinical outcomes and survivorship comparable to primary labral repair.</description>
+      <content:encoded><![CDATA[<pre>1. Eelsing R et al. Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial. J Bone Joint Surg Am. PMID 43118248. doi:10.2106/JBJS.26.00508
+   Take-home: A single preoperative dose of cefazolin does not reduce surgical site infection rates following hardware removal below the knee or from the patella.
+2. Scott G et al. Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthroplasty ('fix and replace') for complex acetabular fractures. Bone Joint J. PMID 43112909. doi:10.1302/0301-620X.108B12.BJJ-2026-0300.R1
+   Take-home: Combined acute acetabular fixation and total hip arthroplasty achieves twenty-year implant survival of eighty percent with excellent functional scores in complex fractures.
+3. Leopold VJ et al. Shortening Toe-Touch Weight Bearing from 6 to 4 Weeks Was Not Associated with Loss of Acetabular Correction After Periacetabular Osteotomy: A Prospective Comparative Cohort Study. JB JS Open Access. PMID 43129846. doi:10.2106/JBJS.OA.26.00226
+   Take-home: Shortening post-operative toe-touch weight bearing from six to four weeks after periacetabular osteotomy maintains acetabular correction without increasing complications.
+4. Yang X et al. Preperitoneal pelvic packing versus angioembolization for haemodynamically unstable pelvic fractures: a systematic review and meta-analysis. Injury. PMID 43131868. doi:10.1016/j.injury.2026.113925
+   Take-home: All-cause mortality is comparable between preperitoneal packing and angioembolization for unstable pelvic fractures, with observed variations driven by patient selection and intervention sequencing.
+5. Shah H et al. Does Early-Stage Perfusion MRI Correlate With Femoral Head Deformity When Legg-Calve-Perthes Disease Heals? Multicenter Prospective Study of Children Between Ages 6 to 8 Treated With Containment Surgery. J Pediatr Orthop. PMID 43142677. doi:10.1097/BPO.0000000000003556
+   Take-home: Early epiphyseal hypo-perfusion on perfusion MRI correlates only weakly with healed femoral head deformity after containment surgery for Perthes disease.
+6. Boissonneault A et al. The association between radiation therapy for heterotopic ossification prophylaxis and surgical site infection after acetabular surgery. J Orthop Trauma. PMID 43138551. doi:10.1097/BOT.0000000000003324
+   Take-home: Prophylactic radiation therapy for heterotopic ossification does not increase the risk of surgical site infection or reoperation after acetabular fracture surgery.
+7. Maldonado DR et al. Improved 2-Year Outcome After Acetabular Labral Reconstruction Using All-Suture Knotless Anchors Comparable With a Propensity-Matched Benchmark Primary Labral Repair Control Group. Arthroscopy. PMID 43123661. doi:10.1002/arj.70719
+   Take-home: Primary acetabular labral reconstruction using all-suture knotless anchors provides two-year clinical outcomes and survivorship comparable to primary labral repair.</pre>]]></content:encoded>
+      <enclosure url="https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W49/ortho-weekly-2026-W49.mp3" length="6345308" type="audio/mpeg"/>
+      <guid isPermaLink="false">ortho-weekly-2026-W49-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:13:11 +0000</pubDate>
+      <itunes:duration>00:17:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-W48 – Ortho Weekly: Hip Preservation, Trauma, and Registry Insights</title>
       <description>1. Addar A et al. Risk Factors for Contralateral Slipped Capital Femoral Epiphysis: Systematic Review and Meta-Analysis of Observational Studies. J Pediatr Orthop. PMID 43097130. doi:10.1097/BPO.0000000000003544

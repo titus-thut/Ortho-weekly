@@ -1,0 +1,171 @@
+{
+  "week": "2026-W49",
+  "title": "Fix and Replace at 20 Years, Cefazolin Trials, and PAO Rehab",
+  "published": "2026-12-06T12:13:11+00:00",
+  "words": 2495,
+  "papers": [
+    {
+      "pmid": "43118248",
+      "title": "Effect of 2,000 mg of Cefazolin on Risk of Wound Infection After Implant Removal Below the Knee or from the Patella: A Multicenter Randomized Clinical Trial.",
+      "journal": "J Bone Joint Surg Am",
+      "authors": [
+        "Eelsing R",
+        "Penning D",
+        "Hoogendoorn JM",
+        "Saltzherr TP",
+        "Ritchie ED",
+        "van den Bremer J",
+        "van Veen RN",
+        "Goslings JC",
+        "Sosef NL",
+        "Woltz S",
+        "Joosse P",
+        "Heijnen LA",
+        "Winkelhagen J",
+        "Mollen RMHG",
+        "van der Veen AH",
+        "Schepers T",
+        "WIFI-2 Collaboration Group"
+      ],
+      "doi": "10.2106/JBJS.26.00508",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This multicentre double-blind RCT provides definitive Level 1 evidence on whether prophylactic cefazolin reduces surgical site infections during routine lower-limb implant removal.",
+      "take_home": "A single preoperative dose of cefazolin does not reduce surgical site infection rates following hardware removal below the knee or from the patella."
+    },
+    {
+      "pmid": "43112909",
+      "title": "Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthroplasty ('fix and replace') for complex acetabular fractures.",
+      "journal": "Bone Joint J",
+      "authors": [
+        "Scott G",
+        "Berwin JT",
+        "Acharya MR",
+        "Ward AJ",
+        "Chesser TJS",
+        "Poole WEC"
+      ],
+      "doi": "10.1302/0301-620X.108B12.BJJ-2026-0300.R1",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Provides rare, critical 15-year survivorship and functional outcome data supporting the 'fix and replace' strategy for acute complex acetabular fractures.",
+      "take_home": "Combined acute acetabular fixation and total hip arthroplasty achieves twenty-year implant survival of eighty percent with excellent functional scores in complex fractures."
+    },
+    {
+      "pmid": "43129846",
+      "title": "Shortening Toe-Touch Weight Bearing from 6 to 4 Weeks Was Not Associated with Loss of Acetabular Correction After Periacetabular Osteotomy: A Prospective Comparative Cohort Study.",
+      "journal": "JB JS Open Access",
+      "authors": [
+        "Leopold VJ",
+        "Dübber B",
+        "Becker LA",
+        "Perka C",
+        "Hardt S"
+      ],
+      "doi": "10.2106/JBJS.OA.26.00226",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Demonstrates in a prospective comparative cohort that shortening toe-touch weight bearing from 6 to 4 weeks after periacetabular osteotomy is safe and avoids loss of correction.",
+      "take_home": "Shortening post-operative toe-touch weight bearing from six to four weeks after periacetabular osteotomy maintains acetabular correction without increasing complications."
+    },
+    {
+      "pmid": "43131868",
+      "title": "Preperitoneal pelvic packing versus angioembolization for haemodynamically unstable pelvic fractures: a systematic review and meta-analysis.",
+      "journal": "Injury",
+      "authors": [
+        "Yang X",
+        "Zhang J",
+        "Liu Z",
+        "Cheng P",
+        "Peng L"
+      ],
+      "doi": "10.1016/j.injury.2026.113925",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "why": "Delivers an updated meta-analysis comparing mortality and clinical efficacy between preperitoneal pelvic packing and angioembolization in hemodynamically unstable pelvic fractures.",
+      "take_home": "All-cause mortality is comparable between preperitoneal packing and angioembolization for unstable pelvic fractures, with observed variations driven by patient selection and intervention sequencing."
+    },
+    {
+      "pmid": "43142677",
+      "title": "Does Early-Stage Perfusion MRI Correlate With Femoral Head Deformity When Legg-Calve-Perthes Disease Heals? Multicenter Prospective Study of Children Between Ages 6 to 8 Treated With Containment Surgery.",
+      "journal": "J Pediatr Orthop",
+      "authors": [
+        "Shah H",
+        "Mercado C",
+        "Chong DY",
+        "Morris WZ",
+        "Laine JC",
+        "Kelly DM",
+        "Sankar WN",
+        "Martin BD",
+        "Singh KA",
+        "Joseph B",
+        "Kim HKW",
+        "International Perthes Study Group"
+      ],
+      "doi": "10.1097/BPO.0000000000003556",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "A multicentre prospective study showing how early perfusion MRI quantification predicts femoral head sphericity after containment surgery in Legg-Calve-Perthes disease.",
+      "take_home": "Early epiphyseal hypo-perfusion on perfusion MRI correlates only weakly with healed femoral head deformity after containment surgery for Perthes disease."
+    },
+    {
+      "pmid": "43138551",
+      "title": "The association between radiation therapy for heterotopic ossification prophylaxis and surgical site infection after acetabular surgery.",
+      "journal": "J Orthop Trauma",
+      "authors": [
+        "Boissonneault A",
+        "Bzovsky S",
+        "Gouveia K",
+        "O'Hara NN",
+        "Gaski GE",
+        "Wills J",
+        "Romeo NM",
+        "Bergin PF",
+        "O'Toole RV",
+        "Sprague S",
+        "Slobogean GP",
+        "PREP-IT Investigators"
+      ],
+      "doi": "10.1097/BOT.0000000000003324",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Uses the large PREPARE trial dataset to evaluate whether radiation therapy for heterotopic ossification prophylaxis increases surgical site infections after posterior acetabular fixation.",
+      "take_home": "Prophylactic radiation therapy for heterotopic ossification does not increase the risk of surgical site infection or reoperation after acetabular fracture surgery."
+    },
+    {
+      "pmid": "43123661",
+      "title": "Improved 2-Year Outcome After Acetabular Labral Reconstruction Using All-Suture Knotless Anchors Comparable With a Propensity-Matched Benchmark Primary Labral Repair Control Group.",
+      "journal": "Arthroscopy",
+      "authors": [
+        "Maldonado DR",
+        "Patel DH",
+        "Cohen MF",
+        "Domb BG"
+      ],
+      "doi": "10.1002/arj.70719",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Shows in a propensity-matched cohort that primary labral reconstruction using modern knotless all-suture anchors achieves 2-year PROMs and clinical benefit comparable to labral repair.",
+      "take_home": "Primary acetabular labral reconstruction using all-suture knotless anchors provides two-year clinical outcomes and survivorship comparable to primary labral repair."
+    }
+  ],
+  "duration": 1057.464,
+  "audio_bytes": 6345308,
+  "audio_url": "https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W49/ortho-weekly-2026-W49.mp3"
+}
