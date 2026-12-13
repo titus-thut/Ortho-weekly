@@ -1,0 +1,162 @@
+{
+  "week": "2026-W50",
+  "title": "Cementing Femoral Stems, Empiric PCC Risks, and LC1 Fixation",
+  "published": "2026-12-13T18:00:55+00:00",
+  "words": 2784,
+  "papers": [
+    {
+      "pmid": "43171847",
+      "title": "Arthroplasty for displaced intracapsular fractures of the femoral neck: A GRADE-based evidence review and decision guide.",
+      "journal": "Injury",
+      "authors": [
+        "Spiezia F",
+        "Migliorini F",
+        "Maffulli N"
+      ],
+      "doi": "10.1016/j.injury.2026.113972",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "why": "Provides a rigorous GRADE-based clinical decision guide on arthroplasty for displaced intracapsular femoral neck fractures, confirming strong recommendations for cementation and delineating clear criteria for total hip arthroplasty versus hemiarthroplasty.",
+      "take_home": "Routine femoral stem cementation is strongly recommended for displaced femoral neck fractures to reduce mortality and periprosthetic fractures, with total hip arthroplasty using dual-mobility cups reserved for fit, independently mobile patients."
+    },
+    {
+      "pmid": "43159597",
+      "title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion.",
+      "journal": "J Trauma Acute Care Surg",
+      "authors": [
+        "Jansen JO",
+        "Stephens SW",
+        "Goldstein B",
+        "Mansfield T",
+        "Sloan SR",
+        "Suen A",
+        "Xu S",
+        "Joseph B",
+        "Holcomb JB",
+        "TAP Study Group, Birmingham, Alabama"
+      ],
+      "doi": "10.1097/TA.0000000000005259",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "A multicentre, double-blind, randomized placebo-controlled trial evaluating the efficacy and safety of early empiric 4-factor prothrombin complex concentrate in severely bleeding trauma patients.",
+      "take_home": "Early empiric administration of four-factor prothrombin complex concentrate in trauma patients predicted to require large-volume transfusion increases six-hour mortality and acute kidney injury requiring renal replacement therapy."
+    },
+    {
+      "pmid": "43165512",
+      "title": "Capsular Repair Improves 2-Year Activities of Daily Living After Hip Arthroscopy With Interportal Capsulotomy for Femoroacetabular Impingement: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "journal": "Arthroscopy",
+      "authors": [
+        "Zhou K",
+        "Zhang P",
+        "Chen D",
+        "Wang L",
+        "Xie J",
+        "Zhong L",
+        "Li C"
+      ],
+      "doi": "10.1002/arj.70869",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "why": "A systematic review and meta-analysis of randomized controlled trials demonstrating that capsular repair after interportal capsulotomy in FAI surgery improves 2-year activities of daily living without significantly impacting reoperation rates or gross outcome scores.",
+      "take_home": "Routine capsular repair following interportal capsulotomy in hip arthroscopy does not improve major patient-reported outcome scores or revision rates at two years compared to leaving the capsule unrepaired."
+    },
+    {
+      "pmid": "43147796",
+      "title": "Surgical Versus Nonsurgical Management of Lateral Compression Type 1 (LC1; AO/OTA 61-B1/B2) Pelvic Ring Injuries: Differences in Fracture Displacement and Pelvic Ring Deformity Accounting for Fracture Stability and Fixation Construct.",
+      "journal": "J Am Acad Orthop Surg",
+      "authors": [
+        "Hoskins W",
+        "Parola R",
+        "Gusho C",
+        "Bravin D",
+        "Crist B",
+        "Milby J",
+        "Della Rocca GJ",
+        "Schweser K",
+        "Stannard JP",
+        "Bellamy J",
+        "Haase D"
+      ],
+      "doi": "10.5435/JAAOS-D-25-01353",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Evaluates displacement and pelvic deformity outcomes in LC1 pelvic ring injuries, establishing how fracture morphology scores and specific anterior-posterior screw constructs dictate stability over nonoperative care.",
+      "take_home": "In surgically treated lateral compression type 1 pelvic ring injuries, anterior ring stabilization with a long percutaneous superior ramus screw significantly reduces secondary pelvic deformity, whereas posterior fixation alone does not."
+    },
+    {
+      "pmid": "43159339",
+      "title": "Medial Open Reduction for Developmental Dysplasia of the Hip Compared to Delayed Anterior Approach: Is there a Difference at Skeletal Maturity?",
+      "journal": "J Pediatr Orthop",
+      "authors": [
+        "Stoddart M",
+        "Cox I",
+        "Atherton WG",
+        "Gargan M",
+        "Thomas S"
+      ],
+      "doi": "10.1097/BPO.0000000000003303",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "why": "Provides essential long-term comparative evidence up to skeletal maturity showing comparable rates of proximal femoral growth disturbance between medial open reduction and delayed anterior approaches for developmental dysplasia of the hip.",
+      "take_home": "Medial open reduction for developmental dysplasia of the hip demonstrates long-term femoral head preservation comparable to the anterolateral approach at skeletal maturity, provided hip abduction in the postoperative spica cast is maintained below 60 degrees."
+    },
+    {
+      "pmid": "43158212",
+      "title": "Lower Lateral Center-Edge Angle, Greater Sharp Acetabular Angle, and Chondral Damage Are Associated With Conversion to Total Hip Arthroplasty After Primary Hip Arthroscopy in Patients Older Than 40 Years.",
+      "journal": "Arthroscopy",
+      "authors": [
+        "Hsu CH",
+        "Yang KH",
+        "Chu CT",
+        "Chuang CA",
+        "Tang HC",
+        "Chiu JC",
+        "Chan YS"
+      ],
+      "doi": "10.1002/arj.70778",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "Identifies radiographic acetabular undercoverage (lower LCEA, greater Sharp angle) and high-grade chondral lesions as primary risk factors for early conversion to total hip arthroplasty after hip arthroscopy in patients over 40 years.",
+      "take_home": "In patients over forty undergoing primary hip arthroscopy, lower lateral center-edge angle, higher Sharp angle, and severe chondral damage are significant independent predictors of early conversion to total hip arthroplasty."
+    },
+    {
+      "pmid": "43152503",
+      "title": "What is the Prevalence and Clinical Outcomes of Isolated Greater Trochanteric Fractures with Intertrochanteric Extension - A Systematic Review and Meta-Analysis.",
+      "journal": "J Orthop Trauma",
+      "authors": [
+        "Girgis A",
+        "Duffy T",
+        "Driscoll A",
+        "Ubong S",
+        "Gonzalez MR",
+        "Kain M",
+        "Ryan SP"
+      ],
+      "doi": "10.1097/BOT.0000000000003327",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "A systematic review and meta-analysis characterising the high rate of occult intertrochanteric extension in radiographic isolated greater trochanteric fractures and comparing complication profiles of operative versus nonoperative protocols.",
+      "take_home": "Occult intertrochanteric extension in apparent isolated greater trochanteric fractures displaces in only 1.2 percent of nonoperatively treated patients, supporting conservative management with protected mobilization."
+    }
+  ],
+  "duration": 1255.272,
+  "audio_bytes": 7532156,
+  "audio_url": "https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W50/ortho-weekly-2026-W50.mp3"
+}
