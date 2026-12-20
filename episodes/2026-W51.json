@@ -1,0 +1,162 @@
+{
+  "week": "2026-W51",
+  "title": "Short edition: the authors' conclusions",
+  "published": "2026-12-20T09:40:14+00:00",
+  "words": 881,
+  "papers": [
+    {
+      "pmid": "43196467",
+      "title": "The Impact of Irrigation Solution on Fracture-Related Infections for Open Long Bone Fractures in Ethiopia: A Randomized Control Trial.",
+      "journal": "J Orthop Trauma",
+      "authors": [
+        "Hailu S",
+        "Gebreyohannes M",
+        "Gebrehana E",
+        "Zewdneh B",
+        "O'Marr JM",
+        "Niknam K",
+        "Zirkle L",
+        "Cevallos N",
+        "Morshed S",
+        "Hobson S"
+      ],
+      "doi": "10.1097/BOT.0000000000003331",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This randomized controlled trial provides rare prospective comparative evidence evaluating the efficacy of alternative antiseptic irrigation solutions versus normal saline to prevent fracture-related infections in open long-bone fractures.",
+      "take_home": "In patients with open tibia or femur fractures in Ethiopia, choice of irrigation solution (colloidal silver, Dakin's 0.025% bleach, or normal saline) was not associated with fracture-related infection risk."
+    },
+    {
+      "pmid": "43192742",
+      "title": "Cost-Effectiveness of Outpatient Versus Inpatient Total Hip Arthroplasty: A Randomized Controlled Trial.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Marsh JD",
+        "Zomar B",
+        "Primeau C",
+        "Bryant D",
+        "Howard J",
+        "Lanting B"
+      ],
+      "doi": "10.1016/j.arth.2026.12.038",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This prospective randomized controlled trial provides high-level evidence confirming the safety and economic cost-effectiveness of same-day discharge outpatient total hip arthroplasty compared with standard inpatient admission.",
+      "take_home": "Outpatient THA was associated with lower mean costs and similar or slightly improved outcomes at three months following surgery, suggesting that an outpatient discharge care pathway for THA is likely cost-effective compared to an inpatient care pathway."
+    },
+    {
+      "pmid": "43209021",
+      "title": "Higher-Grade Beck Labral and Cartilage Damage Is Associated With Inferior Midterm Survivorship After Hip Arthroscopy for Femoroacetabular Impingement Syndrome.",
+      "journal": "Arthroscopy",
+      "authors": [
+        "Elma T",
+        "Buyuksayin O",
+        "Ozsoy M",
+        "Erdem MC",
+        "Ahmadov A",
+        "Eren TK",
+        "Kanatli U"
+      ],
+      "doi": "10.1002/arj.70909",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This midterm cohort study demonstrates that intraoperative high-grade Beck labral and acetabular cartilage damage independently predict composite failure and conversion to total hip arthroplasty at five years following hip arthroscopy for FAIS.",
+      "take_home": "Higher-grade Beck labral and cartilage damage was independently associated with shorter failure-free survivorship after hip arthroscopy for femoroacetabular impingement syndrome."
+    },
+    {
+      "pmid": "43184035",
+      "title": "Low-Dose Aspirin Is Associated with Favorable Venous Thromboembolism Outcomes After Hip Fracture Surgery in High-Risk Patients.",
+      "journal": "J Orthop Trauma",
+      "authors": [
+        "Poursalehian M",
+        "Dinesh A",
+        "Patterson B",
+        "Padubidri A",
+        "Cereijo C",
+        "Peirish R",
+        "Billow D",
+        "Vallier HA"
+      ],
+      "doi": "10.1097/BOT.0000000000003326",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This large multicenter propensity-matched cohort study demonstrates that low-dose aspirin remains safe and effective for venous thromboembolism prophylaxis even among hip fracture patients categorized as high baseline risk.",
+      "take_home": "Among patients at low VTE risk undergoing hip fracture surgery, low-dose aspirin demonstrated similar 90-day DVT, PE, and mortality compared with LMWH, direct factor Xa inhibitors, and other anticoagulant strategies."
+    },
+    {
+      "pmid": "43183151",
+      "title": "Does Adding the Elephant Ear Sign Improve the Positive Predictive Value of Multisign Radiographic Assessment for Acetabular Retroversion?",
+      "journal": "Clin Orthop Relat Res",
+      "authors": [
+        "Yuan S",
+        "Wang HY",
+        "Liu XK",
+        "Su PY",
+        "Han ZC",
+        "Wang Y",
+        "Wang YH",
+        "Yu BH",
+        "Liu Z",
+        "Tian SQ"
+      ],
+      "doi": "10.1097/CORR.0000000000004225",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This diagnostic study clarifies the incremental value of incorporating the elephant ear sign alongside classical radiographic parameters to improve positive predictive value when evaluating acetabular retroversion.",
+      "take_home": "In clinical settings involving symptomatic adult outpatients, clinicians may consider the EES alongside the COS, PWS, and PRISS when interpreting AP pelvic radiographs and considering further CT evaluation."
+    },
+    {
+      "pmid": "43186521",
+      "title": "Observer reliability of RUST and mRUST for long-bone fracture healing assessment: A systematic review and meta-analysis of 54 reports.",
+      "journal": "Injury",
+      "authors": [
+        "Li H",
+        "Zhao Y",
+        "Liu X",
+        "Feng Z"
+      ],
+      "doi": "10.1016/j.injury.2026.113991",
+      "category": "trauma",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": "This systematic review and meta-analysis of 54 studies defines the clinical reliability and rater agreement thresholds of the RUST and modified RUST scoring systems for long-bone fracture union.",
+      "take_home": "RUST inter-rater and intra-rater reliability met the 0.70 reference criterion in traumatic long-bone fracture assessment, whereas the mRUST inter-rater estimate was close to this criterion."
+    },
+    {
+      "pmid": "43183157",
+      "title": "High Return to Sport in High-Level and Elite Athletes After Hip Arthroscopy: A Systematic Review.",
+      "journal": "Arthroscopy",
+      "authors": [
+        "Maldonado-Rosales A",
+        "Maldonado DR",
+        "King IAM",
+        "Uhlig ZC",
+        "Quesada-Jiménez R",
+        "Sugarman EP",
+        "Domb BG"
+      ],
+      "doi": "10.1002/arj.70737",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "why": "This systematic review provides essential prognostic benchmarks on return-to-sport rates, timelines, and post-recovery athletic performance following hip arthroscopy in elite and professional athletes.",
+      "take_home": "Hip arthroscopy in elite athletes is associated with high RTS, reliable preservation of competitive performance, and low reoperation rates, with clinically meaningful improvements in patient-reported outcome measures when reported."
+    }
+  ],
+  "duration": 425.064,
+  "audio_bytes": 2550908,
+  "audio_url": "https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W51/ortho-weekly-2026-W51.mp3"
+}
