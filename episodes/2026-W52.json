@@ -1,0 +1,156 @@
+{
+  "week": "2026-W52",
+  "title": "Short edition: the authors' conclusions",
+  "published": "2026-12-27T10:39:38+00:00",
+  "words": 835,
+  "papers": [
+    {
+      "pmid": "43228011",
+      "title": "Clinical, Radiological, and Quality of Life Outcomes of Robotic-Assisted Functional Alignment Versus Conventional Mechanical Alignment in Total Knee Arthroplasty: A Prospective Randomized Trial With Two-Year Follow-Up.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Valls OB",
+        "Salas JR",
+        "Martinez XL",
+        "Jiménez DR",
+        "Mora Guix JM",
+        "Alonso-Rodríguez Piedra J"
+      ],
+      "doi": "10.1016/j.arth.2026.12.043",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "Robotic-assisted functional alignment in TKA did not demonstrate superior clinical or quality-of-life outcomes compared with conventional mechanical alignment at two-year follow-up."
+    },
+    {
+      "pmid": "43234147",
+      "title": "Rheumatoid Arthritis Is Associated with Increased Periprosthetic Joint Infection After Total Hip Arthroplasty and Hemiarthroplasty for Femoral Neck Fractures.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Ni A",
+        "Qiu A",
+        "Cal E",
+        "Jodoin Z",
+        "McCartney JT",
+        "Hand TL",
+        "Moore CC",
+        "Buttacavoli FA"
+      ],
+      "doi": "10.1016/j.arth.2026.12.055",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "Rheumatoid arthritis was associated with an increased risk of PJI after THA and HA for FNF."
+    },
+    {
+      "pmid": "43237312",
+      "title": "What Is the Survivorship Free From Conversion to THA After Periacetabular Osteotomy for Hip Dysplasia and Acetabular Retroversion? A Four-decade Institutional Series.",
+      "journal": "Clin Orthop Relat Res",
+      "authors": [
+        "Leibold CS",
+        "Alonso Domenech E",
+        "Roshardt J",
+        "Vuillemin N",
+        "Hirt J",
+        "Schenk CD",
+        "Schwab JM",
+        "Tannast M",
+        "Steppacher SD"
+      ],
+      "doi": "10.1097/CORR.0000000000004236",
+      "category": "hip_preservation",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "PAO demonstrated favorable long-term survivorship free from conversion to THA, particularly for acetabular retroversion, with 89% survivorship at 20 years, although the small number of conversions limited definitive comparisons between indications."
+    },
+    {
+      "pmid": "43242695",
+      "title": "Enhanced Fixation Surfaces Have No Benefit on Acetabular Cup Survivorship in Primary THA: A Registry-based Comparative Study.",
+      "journal": "Clin Orthop Relat Res",
+      "authors": [
+        "Kelly MP",
+        "Chang RN",
+        "Prentice HA",
+        "Fasig BH",
+        "Battenberg AK",
+        "Paxton EW"
+      ],
+      "doi": "10.1097/CORR.0000000000004247",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "In our study, enhanced fixation cups were associated with a higher risk of aseptic cup revision compared with conventional cups but no differences in cup revision for loosening."
+    },
+    {
+      "pmid": "43234149",
+      "title": "Implant Governance in Hip and Knee Arthroplasty: Restricted Vendor Agreements, Revision Care, Disposables, and Robotic Platforms Under Episode Payment.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Seyler TM",
+        "Krueger CA",
+        "Scuderi GR",
+        "Mont MA"
+      ],
+      "doi": "10.1016/j.arth.2026.12.063",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "The evidence does not establish a consistently superior purchasing strategy."
+    },
+    {
+      "pmid": "43223337",
+      "title": "Longer Surgery Limits Oral Cephalexin Efficacy in Aseptic Revision Arthroplasty.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Panos JA",
+        "Hannon CP",
+        "Bedard NA",
+        "Sierra RJ",
+        "Abdel MP",
+        "Wyles CC"
+      ],
+      "doi": "10.1016/j.arth.2026.12.041",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "The protective effect of postoperative oral cephalexin on PJI in revision arthroplasty diminished as surgical duration increased, independent of indication and joint."
+    },
+    {
+      "pmid": "43223336",
+      "title": "Greater Familiarity Between Surgeon and Operating Room Allied Health Staff Is Associated With Shorter Case Duration in Total Joint Arthroplasty: A Multi-Institutional Study.",
+      "journal": "J Arthroplasty",
+      "authors": [
+        "Schuyver PVR",
+        "Jaffe A",
+        "Etzioni DA",
+        "H CY",
+        "Elliot M",
+        "Abdel MP",
+        "Springer BD",
+        "Clarke HD"
+      ],
+      "doi": "10.1016/j.arth.2026.12.036",
+      "category": "hip_general",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "why": null,
+      "take_home": "Operative times for TJA were better when the CSTs and CRNs had increased familiarity with the surgeon."
+    }
+  ],
+  "duration": 397.296,
+  "audio_bytes": 2384300,
+  "audio_url": "https://github.com/titus-thut/Ortho-weekly/releases/download/episode-2026-W52/ortho-weekly-2026-W52.mp3"
+}
